@@ -1,0 +1,4 @@
+base_view: users
+label: "Repro 80024: repro_branch_delete"
+
+joins: {}
