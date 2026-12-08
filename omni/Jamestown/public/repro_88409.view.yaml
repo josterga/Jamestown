@@ -1,0 +1,901 @@
+# Reference this view as repro_88409
+schema: public
+table_name: order_items
+
+dimensions:
+  id:
+    primary_key: true
+
+  repro_field_2:
+    sql: ${TABLE}.sale_price * 2
+    label: Repro Field 2
+    description: Repro dimension 2 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_3:
+    sql: ${TABLE}.sale_price * 3
+    label: Repro Field 3
+    description: Repro dimension 3 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_4:
+    sql: ${TABLE}.sale_price * 4
+    label: Repro Field 4
+    description: Repro dimension 4 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_5:
+    sql: ${TABLE}.sale_price * 5
+    label: Repro Field 5
+    description: Repro dimension 5 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_6:
+    sql: ${TABLE}.sale_price * 6
+    label: Repro Field 6
+    description: Repro dimension 6 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_7:
+    sql: ${TABLE}.sale_price * 7
+    label: Repro Field 7
+    description: Repro dimension 7 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_8:
+    sql: ${TABLE}.sale_price * 8
+    label: Repro Field 8
+    description: Repro dimension 8 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_9:
+    sql: ${TABLE}.sale_price * 9
+    label: Repro Field 9
+    description: Repro dimension 9 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_10:
+    sql: ${TABLE}.sale_price * 10
+    label: Repro Field 10
+    description: Repro dimension 10 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_11:
+    sql: ${TABLE}.sale_price * 11
+    label: Repro Field 11
+    description: Repro dimension 11 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_12:
+    sql: ${TABLE}.sale_price * 12
+    label: Repro Field 12
+    description: Repro dimension 12 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_13:
+    sql: ${TABLE}.sale_price * 13
+    label: Repro Field 13
+    description: Repro dimension 13 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_14:
+    sql: ${TABLE}.sale_price * 14
+    label: Repro Field 14
+    description: Repro dimension 14 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_15:
+    sql: ${TABLE}.sale_price * 15
+    label: Repro Field 15
+    description: Repro dimension 15 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_16:
+    sql: ${TABLE}.sale_price * 16
+    label: Repro Field 16
+    description: Repro dimension 16 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_17:
+    sql: ${TABLE}.sale_price * 17
+    label: Repro Field 17
+    description: Repro dimension 17 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_18:
+    sql: ${TABLE}.sale_price * 18
+    label: Repro Field 18
+    description: Repro dimension 18 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_19:
+    sql: ${TABLE}.sale_price * 19
+    label: Repro Field 19
+    description: Repro dimension 19 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_20:
+    sql: ${TABLE}.sale_price * 20
+    label: Repro Field 20
+    description: Repro dimension 20 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_21:
+    sql: ${TABLE}.sale_price * 21
+    label: Repro Field 21
+    description: Repro dimension 21 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_22:
+    sql: ${TABLE}.sale_price * 22
+    label: Repro Field 22
+    description: Repro dimension 22 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_23:
+    sql: ${TABLE}.sale_price * 23
+    label: Repro Field 23
+    description: Repro dimension 23 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_24:
+    sql: ${TABLE}.sale_price * 24
+    label: Repro Field 24
+    description: Repro dimension 24 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_25:
+    sql: ${TABLE}.sale_price * 25
+    label: Repro Field 25
+    description: Repro dimension 25 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_26:
+    sql: ${TABLE}.sale_price * 26
+    label: Repro Field 26
+    description: Repro dimension 26 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_27:
+    sql: ${TABLE}.sale_price * 27
+    label: Repro Field 27
+    description: Repro dimension 27 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_28:
+    sql: ${TABLE}.sale_price * 28
+    label: Repro Field 28
+    description: Repro dimension 28 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_29:
+    sql: ${TABLE}.sale_price * 29
+    label: Repro Field 29
+    description: Repro dimension 29 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_30:
+    sql: ${TABLE}.sale_price * 30
+    label: Repro Field 30
+    description: Repro dimension 30 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_31:
+    sql: ${TABLE}.sale_price * 31
+    label: Repro Field 31
+    description: Repro dimension 31 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_32:
+    sql: ${TABLE}.sale_price * 32
+    label: Repro Field 32
+    description: Repro dimension 32 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_33:
+    sql: ${TABLE}.sale_price * 33
+    label: Repro Field 33
+    description: Repro dimension 33 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_34:
+    sql: ${TABLE}.sale_price * 34
+    label: Repro Field 34
+    description: Repro dimension 34 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_35:
+    sql: ${TABLE}.sale_price * 35
+    label: Repro Field 35
+    description: Repro dimension 35 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_36:
+    sql: ${TABLE}.sale_price * 36
+    label: Repro Field 36
+    description: Repro dimension 36 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_37:
+    sql: ${TABLE}.sale_price * 37
+    label: Repro Field 37
+    description: Repro dimension 37 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_38:
+    sql: ${TABLE}.sale_price * 38
+    label: Repro Field 38
+    description: Repro dimension 38 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_39:
+    sql: ${TABLE}.sale_price * 39
+    label: Repro Field 39
+    description: Repro dimension 39 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_40:
+    sql: ${TABLE}.sale_price * 40
+    label: Repro Field 40
+    description: Repro dimension 40 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_41:
+    sql: ${TABLE}.sale_price * 41
+    label: Repro Field 41
+    description: Repro dimension 41 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_42:
+    sql: ${TABLE}.sale_price * 42
+    label: Repro Field 42
+    description: Repro dimension 42 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_43:
+    sql: ${TABLE}.sale_price * 43
+    label: Repro Field 43
+    description: Repro dimension 43 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_44:
+    sql: ${TABLE}.sale_price * 44
+    label: Repro Field 44
+    description: Repro dimension 44 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_45:
+    sql: ${TABLE}.sale_price * 45
+    label: Repro Field 45
+    description: Repro dimension 45 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_46:
+    sql: ${TABLE}.sale_price * 46
+    label: Repro Field 46
+    description: Repro dimension 46 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_47:
+    sql: ${TABLE}.sale_price * 47
+    label: Repro Field 47
+    description: Repro dimension 47 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_48:
+    sql: ${TABLE}.sale_price * 48
+    label: Repro Field 48
+    description: Repro dimension 48 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_49:
+    sql: ${TABLE}.sale_price * 49
+    label: Repro Field 49
+    description: Repro dimension 49 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_50:
+    sql: ${TABLE}.sale_price * 50
+    label: Repro Field 50
+    description: Repro dimension 50 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_51:
+    sql: ${TABLE}.sale_price * 51
+    label: Repro Field 51
+    description: Repro dimension 51 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_52:
+    sql: ${TABLE}.sale_price * 52
+    label: Repro Field 52
+    description: Repro dimension 52 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_53:
+    sql: ${TABLE}.sale_price * 53
+    label: Repro Field 53
+    description: Repro dimension 53 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_54:
+    sql: ${TABLE}.sale_price * 54
+    label: Repro Field 54
+    description: Repro dimension 54 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_55:
+    sql: ${TABLE}.sale_price * 55
+    label: Repro Field 55
+    description: Repro dimension 55 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_56:
+    sql: ${TABLE}.sale_price * 56
+    label: Repro Field 56
+    description: Repro dimension 56 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_57:
+    sql: ${TABLE}.sale_price * 57
+    label: Repro Field 57
+    description: Repro dimension 57 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_58:
+    sql: ${TABLE}.sale_price * 58
+    label: Repro Field 58
+    description: Repro dimension 58 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_59:
+    sql: ${TABLE}.sale_price * 59
+    label: Repro Field 59
+    description: Repro dimension 59 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_60:
+    sql: ${TABLE}.sale_price * 60
+    label: Repro Field 60
+    description: Repro dimension 60 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_61:
+    sql: ${TABLE}.sale_price * 61
+    label: Repro Field 61
+    description: Repro dimension 61 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_62:
+    sql: ${TABLE}.sale_price * 62
+    label: Repro Field 62
+    description: Repro dimension 62 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_63:
+    sql: ${TABLE}.sale_price * 63
+    label: Repro Field 63
+    description: Repro dimension 63 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_64:
+    sql: ${TABLE}.sale_price * 64
+    label: Repro Field 64
+    description: Repro dimension 64 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_65:
+    sql: ${TABLE}.sale_price * 65
+    label: Repro Field 65
+    description: Repro dimension 65 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_66:
+    sql: ${TABLE}.sale_price * 66
+    label: Repro Field 66
+    description: Repro dimension 66 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_67:
+    sql: ${TABLE}.sale_price * 67
+    label: Repro Field 67
+    description: Repro dimension 67 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_68:
+    sql: ${TABLE}.sale_price * 68
+    label: Repro Field 68
+    description: Repro dimension 68 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_69:
+    sql: ${TABLE}.sale_price * 69
+    label: Repro Field 69
+    description: Repro dimension 69 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_70:
+    sql: ${TABLE}.sale_price * 70
+    label: Repro Field 70
+    description: Repro dimension 70 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_71:
+    sql: ${TABLE}.sale_price * 71
+    label: Repro Field 71
+    description: Repro dimension 71 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_72:
+    sql: ${TABLE}.sale_price * 72
+    label: Repro Field 72
+    description: Repro dimension 72 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_73:
+    sql: ${TABLE}.sale_price * 73
+    label: Repro Field 73
+    description: Repro dimension 73 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_74:
+    sql: ${TABLE}.sale_price * 74
+    label: Repro Field 74
+    description: Repro dimension 74 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_75:
+    sql: ${TABLE}.sale_price * 75
+    label: Repro Field 75
+    description: Repro dimension 75 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_76:
+    sql: ${TABLE}.sale_price * 76
+    label: Repro Field 76
+    description: Repro dimension 76 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_77:
+    sql: ${TABLE}.sale_price * 77
+    label: Repro Field 77
+    description: Repro dimension 77 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_78:
+    sql: ${TABLE}.sale_price * 78
+    label: Repro Field 78
+    description: Repro dimension 78 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_79:
+    sql: ${TABLE}.sale_price * 79
+    label: Repro Field 79
+    description: Repro dimension 79 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_80:
+    sql: ${TABLE}.sale_price * 80
+    label: Repro Field 80
+    description: Repro dimension 80 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_81:
+    sql: ${TABLE}.sale_price * 81
+    label: Repro Field 81
+    description: Repro dimension 81 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_82:
+    sql: ${TABLE}.sale_price * 82
+    label: Repro Field 82
+    description: Repro dimension 82 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_83:
+    sql: ${TABLE}.sale_price * 83
+    label: Repro Field 83
+    description: Repro dimension 83 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_84:
+    sql: ${TABLE}.sale_price * 84
+    label: Repro Field 84
+    description: Repro dimension 84 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_85:
+    sql: ${TABLE}.sale_price * 85
+    label: Repro Field 85
+    description: Repro dimension 85 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_86:
+    sql: ${TABLE}.sale_price * 86
+    label: Repro Field 86
+    description: Repro dimension 86 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_87:
+    sql: ${TABLE}.sale_price * 87
+    label: Repro Field 87
+    description: Repro dimension 87 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_88:
+    sql: ${TABLE}.sale_price * 88
+    label: Repro Field 88
+    description: Repro dimension 88 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_89:
+    sql: ${TABLE}.sale_price * 89
+    label: Repro Field 89
+    description: Repro dimension 89 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_90:
+    sql: ${TABLE}.sale_price * 90
+    label: Repro Field 90
+    description: Repro dimension 90 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_91:
+    sql: ${TABLE}.sale_price * 91
+    label: Repro Field 91
+    description: Repro dimension 91 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_92:
+    sql: ${TABLE}.sale_price * 92
+    label: Repro Field 92
+    description: Repro dimension 92 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_93:
+    sql: ${TABLE}.sale_price * 93
+    label: Repro Field 93
+    description: Repro dimension 93 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_94:
+    sql: ${TABLE}.sale_price * 94
+    label: Repro Field 94
+    description: Repro dimension 94 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_95:
+    sql: ${TABLE}.sale_price * 95
+    label: Repro Field 95
+    description: Repro dimension 95 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_96:
+    sql: ${TABLE}.sale_price * 96
+    label: Repro Field 96
+    description: Repro dimension 96 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_97:
+    sql: ${TABLE}.sale_price * 97
+    label: Repro Field 97
+    description: Repro dimension 97 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_98:
+    sql: ${TABLE}.sale_price * 98
+    label: Repro Field 98
+    description: Repro dimension 98 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_99:
+    sql: ${TABLE}.sale_price * 99
+    label: Repro Field 99
+    description: Repro dimension 99 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_100:
+    sql: ${TABLE}.sale_price * 100
+    label: Repro Field 100
+    description: Repro dimension 100 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_101:
+    sql: ${TABLE}.sale_price * 101
+    label: Repro Field 101
+    description: Repro dimension 101 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_102:
+    sql: ${TABLE}.sale_price * 102
+    label: Repro Field 102
+    description: Repro dimension 102 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_103:
+    sql: ${TABLE}.sale_price * 103
+    label: Repro Field 103
+    description: Repro dimension 103 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_104:
+    sql: ${TABLE}.sale_price * 104
+    label: Repro Field 104
+    description: Repro dimension 104 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_105:
+    sql: ${TABLE}.sale_price * 105
+    label: Repro Field 105
+    description: Repro dimension 105 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_106:
+    sql: ${TABLE}.sale_price * 106
+    label: Repro Field 106
+    description: Repro dimension 106 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_107:
+    sql: ${TABLE}.sale_price * 107
+    label: Repro Field 107
+    description: Repro dimension 107 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_108:
+    sql: ${TABLE}.sale_price * 108
+    label: Repro Field 108
+    description: Repro dimension 108 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_109:
+    sql: ${TABLE}.sale_price * 109
+    label: Repro Field 109
+    description: Repro dimension 109 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_110:
+    sql: ${TABLE}.sale_price * 110
+    label: Repro Field 110
+    description: Repro dimension 110 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_111:
+    sql: ${TABLE}.sale_price * 111
+    label: Repro Field 111
+    description: Repro dimension 111 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_112:
+    sql: ${TABLE}.sale_price * 112
+    label: Repro Field 112
+    description: Repro dimension 112 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_113:
+    sql: ${TABLE}.sale_price * 113
+    label: Repro Field 113
+    description: Repro dimension 113 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_114:
+    sql: ${TABLE}.sale_price * 114
+    label: Repro Field 114
+    description: Repro dimension 114 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_115:
+    sql: ${TABLE}.sale_price * 115
+    label: Repro Field 115
+    description: Repro dimension 115 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_116:
+    sql: ${TABLE}.sale_price * 116
+    label: Repro Field 116
+    description: Repro dimension 116 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_117:
+    sql: ${TABLE}.sale_price * 117
+    label: Repro Field 117
+    description: Repro dimension 117 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_118:
+    sql: ${TABLE}.sale_price * 118
+    label: Repro Field 118
+    description: Repro dimension 118 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_119:
+    sql: ${TABLE}.sale_price * 119
+    label: Repro Field 119
+    description: Repro dimension 119 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_120:
+    sql: ${TABLE}.sale_price * 120
+    label: Repro Field 120
+    description: Repro dimension 120 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_121:
+    sql: ${TABLE}.sale_price * 121
+    label: Repro Field 121
+    description: Repro dimension 121 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_122:
+    sql: ${TABLE}.sale_price * 122
+    label: Repro Field 122
+    description: Repro dimension 122 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_123:
+    sql: ${TABLE}.sale_price * 123
+    label: Repro Field 123
+    description: Repro dimension 123 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_124:
+    sql: ${TABLE}.sale_price * 124
+    label: Repro Field 124
+    description: Repro dimension 124 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_125:
+    sql: ${TABLE}.sale_price * 125
+    label: Repro Field 125
+    description: Repro dimension 125 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_126:
+    sql: ${TABLE}.sale_price * 126
+    label: Repro Field 126
+    description: Repro dimension 126 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_127:
+    sql: ${TABLE}.sale_price * 127
+    label: Repro Field 127
+    description: Repro dimension 127 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_128:
+    sql: ${TABLE}.sale_price * 128
+    label: Repro Field 128
+    description: Repro dimension 128 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_129:
+    sql: ${TABLE}.sale_price * 129
+    label: Repro Field 129
+    description: Repro dimension 129 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_130:
+    sql: ${TABLE}.sale_price * 130
+    label: Repro Field 130
+    description: Repro dimension 130 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_131:
+    sql: ${TABLE}.sale_price * 131
+    label: Repro Field 131
+    description: Repro dimension 131 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_132:
+    sql: ${TABLE}.sale_price * 132
+    label: Repro Field 132
+    description: Repro dimension 132 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_133:
+    sql: ${TABLE}.sale_price * 133
+    label: Repro Field 133
+    description: Repro dimension 133 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_134:
+    sql: ${TABLE}.sale_price * 134
+    label: Repro Field 134
+    description: Repro dimension 134 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_135:
+    sql: ${TABLE}.sale_price * 135
+    label: Repro Field 135
+    description: Repro dimension 135 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_136:
+    sql: ${TABLE}.sale_price * 136
+    label: Repro Field 136
+    description: Repro dimension 136 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_137:
+    sql: ${TABLE}.sale_price * 137
+    label: Repro Field 137
+    description: Repro dimension 137 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_138:
+    sql: ${TABLE}.sale_price * 138
+    label: Repro Field 138
+    description: Repro dimension 138 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_139:
+    sql: ${TABLE}.sale_price * 139
+    label: Repro Field 139
+    description: Repro dimension 139 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_140:
+    sql: ${TABLE}.sale_price * 140
+    label: Repro Field 140
+    description: Repro dimension 140 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_141:
+    sql: ${TABLE}.sale_price * 141
+    label: Repro Field 141
+    description: Repro dimension 141 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_142:
+    sql: ${TABLE}.sale_price * 142
+    label: Repro Field 142
+    description: Repro dimension 142 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_143:
+    sql: ${TABLE}.sale_price * 143
+    label: Repro Field 143
+    description: Repro dimension 143 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_144:
+    sql: ${TABLE}.sale_price * 144
+    label: Repro Field 144
+    description: Repro dimension 144 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_145:
+    sql: ${TABLE}.sale_price * 145
+    label: Repro Field 145
+    description: Repro dimension 145 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_146:
+    sql: ${TABLE}.sale_price * 146
+    label: Repro Field 146
+    description: Repro dimension 146 for ticket 88409
+    group_label: 2️⃣ Pre Auction > 📋 Listing
+
+  repro_field_147:
+    sql: ${TABLE}.sale_price * 147
+    label: Repro Field 147
+    description: Repro dimension 147 for ticket 88409
+    group_label: 4️⃣ Post Auction > 💰 Fees
+
+  repro_field_148:
+    sql: ${TABLE}.sale_price * 148
+    label: Repro Field 148
+    description: Repro dimension 148 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🏁 Auction End
+
+  repro_field_149:
+    sql: ${TABLE}.sale_price * 149
+    label: Repro Field 149
+    description: Repro dimension 149 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
+
+  repro_field_900:
+    sql: ${TABLE}.sale_price * 900
+    label: Repro Field 900
+    description: Repro dimension 900 for ticket 88409
+    group_label: 3️⃣ Live Auctions > 🚗 Vehicle
