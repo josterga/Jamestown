@@ -9,10 +9,6 @@ dimensions:
   shipped_at: {}
   delivered_at: {}
 
-  id:
-    format: ID
-    primary_key: true
-
   order_id:
     format: ID
 
@@ -37,6 +33,11 @@ measures:
     label: Order Items Count Copy
     format: NUMBER_0
     aggregate_type: count
-# this is just a comment
-#commenting again
-#comment
+
+  # this is just a comment
+  #commenting again
+  #comment
+  new_measure:
+    label: Order Items Count Copy
+    format: NUMBER_0
+    aggregate_type: count
