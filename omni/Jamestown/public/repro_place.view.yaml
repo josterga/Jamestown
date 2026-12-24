@@ -3,13 +3,10 @@ label: Repro Place
 description: Repro view for issue 83426
 
 schema: public
-table_name: distribution_centers
-renamed_from: distribution_centers
+table_name: products
+renamed_from: products
 
 dimensions:
-  latitude: {}
-  longitude: {}
-
   name:
     label: Place Name
     tags: [ pii ]
@@ -20,7 +17,9 @@ dimensions:
     description: The unique identifier
     primary_key: true
 
+  sku:
+    label: SKU Code
+
 measures:
   count:
     aggregate_type: count
-#comment
