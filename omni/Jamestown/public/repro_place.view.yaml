@@ -1,0 +1,26 @@
+# Reference this view as repro_place
+label: Repro Place
+description: Repro view for issue 83426
+
+schema: public
+table_name: distribution_centers
+renamed_from: distribution_centers
+
+dimensions:
+  latitude: {}
+  longitude: {}
+
+  name:
+    label: Place Name
+    tags: [ pii ]
+    description: The name of the place
+
+  id:
+    format: ID
+    description: The unique identifier
+    primary_key: true
+
+measures:
+  count:
+    aggregate_type: count
+#comment
