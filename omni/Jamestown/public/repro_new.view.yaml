@@ -1,0 +1,20 @@
+# Reference this view as repro_new
+label: Repro Place
+description: Repro view for issue 83426
+
+schema: public
+table_name: inventory_items
+renamed_from: inventory_items
+
+dimensions:
+  id:
+    format: ID
+    description: The unique identifier
+    primary_key: true
+
+  cost:
+    label: Item Cost
+
+measures:
+  count:
+    aggregate_type: count

@@ -3,22 +3,17 @@ label: Repro Place
 description: Repro view for issue 83426
 
 schema: public
-table_name: products
-renamed_from: products
+table_name: events
+renamed_from: events
 
 dimensions:
-  name:
-    label: Place Name
-    tags: [ pii ]
-    description: The name of the place
-
   id:
     format: ID
     description: The unique identifier
     primary_key: true
 
-  sku:
-    label: SKU Code
+  city:
+    label: Event City
 
 measures:
   count:
