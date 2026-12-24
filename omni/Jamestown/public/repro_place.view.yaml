@@ -3,8 +3,8 @@ label: Repro Place
 description: Repro view for issue 83426
 
 schema: public
-table_name: distribution_centers
-renamed_from: distribution_centers
+table_name: events
+renamed_from: events
 
 dimensions:
   id:
@@ -12,8 +12,8 @@ dimensions:
     description: The unique identifier
     primary_key: true
 
-  name:
-    label: Center Name
+  city:
+    label: Event City
 
 measures:
   count:
