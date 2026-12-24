@@ -1,6 +1,7 @@
 # Reference this view as repro_place
 label: Repro Place
 description: Repro view for issue 83426
+
 schema: public
 table_name: distribution_centers
 renamed_from: distribution_centers
@@ -16,9 +17,10 @@ dimensions:
 
   id:
     format: ID
-    primary_key: true
     description: The unique identifier
+    primary_key: true
 
 measures:
   count:
     aggregate_type: count
+#comment
