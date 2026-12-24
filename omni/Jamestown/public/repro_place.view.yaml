@@ -1,25 +1,33 @@
 # Reference this view as repro_place
-label: Repro Place
-description: Repro view for issue 83426
-
 schema: public
 table_name: products
 renamed_from: products
 
 dimensions:
-  name:
-    label: Place Name
-    tags: [ pii ]
-    description: The name of the place
+  name: {}
+  cost: {}
+  category: {}
 
   id:
     format: ID
-    description: The unique identifier
-    primary_key: true
 
   sku:
     label: SKU Code
 
+  department:
+    label: TEST 2
+    tags: [ test_tag ]
+
+  retail_price:
+    sql: '"RETAIL_PRICE"'
+    label: TEST
+    tags: [ test_tag ]
+
+  distribution_center_id:
+    format: ID
+
 measures:
   count:
     aggregate_type: count
+
+custom_compound_primary_key_sql: [ "${products.id}" ]
