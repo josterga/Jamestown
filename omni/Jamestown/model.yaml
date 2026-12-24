@@ -25,3 +25,4 @@ skills:
     description: a skill
     # required_access_grants: [ embed_grant ]
     required_access_grants: [ embed_grant ]
+# repro 83426 fix-attempt-1
